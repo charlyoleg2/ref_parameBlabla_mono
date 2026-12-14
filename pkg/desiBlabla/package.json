@@ -57,7 +57,7 @@
 		"clean": "rimraf dist dist2 node_modules"
 	},
 	"dependencies": {
-		"geometrix": "^1.0.43"
+		"geometrix": "^1.0.44"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
@@ -65,8 +65,8 @@
 		"eslint": "^10.17.0",
 		"eslint-config-prettier": "^10.2.0",
 		"npm-run-all2": "^9.1.0",
-		"prettier": "^3.10.2",
-		"rimraf": "^6.1.4",
+		"prettier": "^3.10.3",
+		"rimraf": "^6.1.5",
 		"rolldown": "^1.5.0",
 		"svgo": "^4.1.0",
 		"tsdown": "^0.23.10",
